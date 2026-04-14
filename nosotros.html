@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+        <div class="logo-titulo">
+    <img src="img/logo.png" alt="Logo" class="logo">
+    <h1>Tienda el Dibu</h1>
+    </div>
+
+<nav class="menu">
+  <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  <ul id="menu-lista">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="productos.html">Productos</a></li>
+    <li><a href="nosotros.html" class="activo">Nosotros</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul>
+</nav>
+
+<script>
+  function toggleMenu() {
+    const lista = document.getElementById("menu-lista");
+    lista.classList.toggle("abierto");
+  }
+</script>
+
+  <h1 id="Inicio"></h1>
+
+  <h1 id="Productos"></h1>
+
+  <h1 id="Inicio"></h1>
+
+  <h1 id="Nosotros"></h1>
+
+  <section class="nosotros">
+    <h1>Nosotros</h1>
+  </section>
+
+  <section class="parrafo">
+
+  <p>Tienda el Dibu nació con una idea simple: ser el lugar al que todos quieren volver. 
+  Somos una librería y regalería de barrio con corazón grande, donde encontrás desde los 
+  útiles del día a día hasta ese regalo especial que estabas buscando.</p>
+
+  <p>Creemos que cada cuaderno tiene una historia que todavía no se escribió, y que el 
+  regalo correcto puede alegrarle el día a cualquiera. Por eso elegimos cada producto con 
+  cuidado, pensando en vos.</p>
+
+  <p>Acá te atendemos como se debe: con buena onda, sin apuro, y con ganas de ayudarte 
+  a encontrar lo que necesitás. Somos vecinos antes que vendedores.</p>
+</section>
+</body>
+</html>

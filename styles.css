@@ -1,0 +1,360 @@
+/* ===== BODY ===== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  text-align: center;
+
+  background: #aeeeb4;
+  background: radial-gradient(circle, rgba(174, 238, 180, 1) 0%, rgba(148, 187, 233, 1) 100%);
+  background-size: 400% 400%;
+  animation: fondo 20s ease infinite;
+  padding-top: 30px;
+}
+
+/* ===== MENÚ MODERNO ===== */
+.menu {
+  background: #020024;
+  background: linear-gradient(90deg, rgb(94, 141, 212) 0%, rgb(91, 91, 189) 35%, rgb(128, 91, 215) 100%);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  position: sticky;
+  z-index: 1000; /* importante */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  margin-top: 20px;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+  text-decoration-color: rgb(2, 33, 86);
+  text-underline-offset: 4px; /* separa un poco el subrayado del texto */
+  text-decoration-thickness: 3px;
+}
+
+/* ===== TITULO ===== */
+
+.logo-titulo {
+  display: flex;
+  align-items: center; /* alinea vertical */
+  justify-content: center; /* centra en pantalla */
+  gap: 10px; /* espacio entre logo y texto */
+}
+
+.logo {
+  width: 60px; /* ajusta tamaño */
+  height: auto;
+}
+
+.logo-titulo h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #290e8b;
+  font-family: 'Sora', sans-serif;
+}
+
+/* Texto */
+.texto {
+  padding: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* ===== BOTÓN MODERNO ===== */
+.btn {
+  margin: 10px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(45deg, #263B6A, #6984A9);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== MAPA ===== */
+.mapa iframe {
+  width: 90%;
+  height: 300px;
+  border-radius: 15px;
+  margin: 20px auto;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+
+  .contenedor {
+    grid-template-columns: 1fr;
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .menu ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .titulo {
+    font-size: 26px;
+  }
+}
+
+.menu a.activo {
+  background: linear-gradient(90deg, #EEFABD 0%, #A0D585 100%);
+  color: black;
+  border-radius: 20px;
+  transform: scale(1.1);
+}
+
+.menu a.activo::after {
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #f4a261;
+}
+
+.nosotros {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+h1 {
+  margin: -20px 0;
+}
+
+/* From Uiverse.io by adamgiebl */ 
+.btn-wsp {
+  display: flex;
+  align-items: center;
+  font-family: inherit;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 17px;
+  padding: 0.8em 1.3em 0.8em 0.9em;
+  color: white;  /* ← color de letra acá */
+  background: #ad5389;
+  background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+  border: none;
+  letter-spacing: 0.05em;
+  border-radius: 16px;
+  margin: 0 auto;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.btn-wsp svg {
+  margin-right: 3px;
+  transform: rotate(30deg);
+  transition: transform 0.5s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.btn-wsp span {
+  transition: transform 0.5s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.btn-wsp:hover svg {
+  transform: translateX(5px) rotate(90deg);
+}
+
+.btn-wsp:hover span {
+  transform: translateX(7px);
+}
+
+.btn-wsp:active {
+  transform: scale(0.9);
+  transition: all 100ms ease;
+}
+
+.grilla-cards {
+  display: flex;
+  flex-wrap: wrap;      /* si no entran, bajan a la siguiente fila */
+  gap: 24px;            /* espacio entre cards */
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.card {
+  position: relative;
+  width: 350px;
+  aspect-ratio: 16/9;
+  background-color: #73cf5a;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  perspective: 1000px;
+  box-shadow: 0 0 0 5px #15851580;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  margin: 0 auto;
+  margin-bottom: 30px;
+}
+
+.card svg {
+  width: 48px;
+  fill: #333;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(255, 255, 255, 0.2);
+}
+
+.card__content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #7aa656;
+  transform: rotateX(-90deg);
+  transform-origin: bottom;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card:hover .card__content {
+  transform: rotateX(0deg);
+}
+
+.card__title {
+  margin: 0;
+  font-size: 20px;
+  color: #000000;
+  font-weight: 700;
+}
+
+.card:hover svg {
+  scale: 0;
+}
+
+.card__description {
+  margin: 10px 0 10px;
+  font-size: 12px;
+  color: #000000;
+  line-height: 1.4;
+}
+
+.secondary {
+  background: transparent;
+  color: #26a66a;
+  border: 1px solid #53b529;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ===== BOTÓN HAMBURGUESA ===== */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* ===== BUSCADOR ===== */
+#buscador {
+  width: 90%;
+  max-width: 500px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  margin: 20px auto;
+  display: block;
+  font-size: 15px;
+}
+
+/* ===== CARDS ===== */
+.card {
+  width: 100%;
+  max-width: 350px;
+}
+
+/* ===== RESPONSIVE MÓVIL ===== */
+@media (max-width: 600px) {
+
+  /* Menú */
+  .menu-toggle {
+    display: block;
+  }
+
+  .menu ul {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 0;
+  }
+
+  .menu ul.abierto {
+    display: flex;
+  }
+
+  /* Logo y título */
+  .logo-titulo h1 {
+    font-size: 20px;
+  }
+
+  .logo {
+    width: 45px;
+  }
+
+  /* Cards: una por fila */
+  .grilla-cards {
+    padding: 0 10px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 4/3; /* más alto en móvil para que se lea bien */
+  }
+
+  /* Buscador */
+  #buscador {
+    width: 85%;
+  }
+}
